@@ -1,0 +1,6 @@
+@RailwayReservationNew.csproj_HostAddress = http://localhost:5120
+
+GET {{RailwayReservationNew.csproj_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
